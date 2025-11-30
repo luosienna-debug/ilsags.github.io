@@ -6,7 +6,7 @@
   <title>空天地一体化实验室 | Integrated Laboratory for Space, Air, and Ground Systems</title>
 
   <style>
-    /* ========= 基本重置与变量 ========= */
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     :root{
       --bg-dark: #04081a;
@@ -29,7 +29,7 @@
       scroll-behavior: smooth;
     }
 
-    /* ========= 顶部导航 ========= */
+
     header {
       position: fixed; top:0; left:0; right:0; z-index:100;
       height:72px; display:flex; align-items:center; justify-content:space-between;
@@ -62,7 +62,7 @@
       transform: translateY(-2px);
     }
 
-    /* 语言切换按钮 - 修复重叠问题 */
+
     .lang { 
       display:flex; 
       gap:0; 
@@ -83,8 +83,8 @@
       font-weight:700;
       transition: all 0.3s ease;
       min-width: 70px;
-      z-index: 10; /* 确保按钮在最上层 */
-      position: relative; /* 确保z-index生效 */
+      z-index: 10; 
+      position: relative;
     }
     .lang button.active { 
       background:var(--primary); 
@@ -95,7 +95,6 @@
       background: rgba(255,255,255,0.05);
     }
 
-    /* ========= Hero 区 ========= */
     .hero {
       height: 85vh; 
       min-height:520px; 
@@ -144,7 +143,6 @@
       max-width:80%; 
     }
 
-    /* 小 CTA 区 */
     .hero-cta { display:flex; gap:16px; align-items:center; margin-top:20px; }
     .btn { 
       padding:14px 24px; 
@@ -174,7 +172,6 @@
       transform: translateY(-3px);
     }
 
-    /* hero 右侧示意卡 */
     .hero-right { width:380px; min-width:280px; }
     .card {
       background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
@@ -200,7 +197,7 @@
       line-height:1.6; 
     }
 
-    /* ========= 主体容器（各模块） ========= */
+
     main { 
       max-width:1280px; 
       margin:var(--spacing-lg) auto 100px; 
@@ -230,7 +227,6 @@
       margin-bottom: 16px;
     }
 
-    /* planning 卡片行 */
     .cards { 
       display:flex; 
       gap:20px; 
@@ -262,7 +258,6 @@
       line-height:1.6; 
     }
 
-    /* projects 列表 */
     .proj-list { display:block; margin-top:16px; }
     .proj-item { 
       background: rgba(10,132,255,0.05); 
@@ -287,7 +282,6 @@
       margin-bottom: 12px;
     }
 
-    /* 页面切换按钮 */
     .page-switcher {
       display: flex;
       justify-content: center;
@@ -313,7 +307,6 @@
       transform: translateY(-3px);
     }
 
-    /* 页面内容区域 */
     .page-content {
       display: none;
     }
@@ -327,7 +320,6 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* 特色部分 */
     .features {
       display: flex;
       gap: 20px;
@@ -357,7 +349,6 @@
       line-height: 1.6;
     }
 
-    /* 联系我们部分样式 */
     .contact-info {
       display: flex;
       flex-wrap: wrap;
@@ -382,7 +373,6 @@
       margin: 0;
     }
 
-    /* ========= 技术与产品服务部分 ========= */
     .services-section {
       margin: 60px 0;
     }
@@ -466,7 +456,6 @@
       color: var(--accent);
     }
 
-    /* footer */
     footer { 
       text-align:center; 
       margin-top:60px; 
@@ -476,7 +465,6 @@
       font-size: 0.9rem;
     }
 
-    /* 响应式 */
     @media (max-width: 1024px){
       .hero-inner { flex-direction:column; align-items:flex-start; }
       .hero-right { width:100%; }
@@ -509,7 +497,6 @@
 </head>
 <body>
 
-  <!-- ========== 顶部 Header ========== -->
   <header>
     <div class="brand">
       <div class="logo">SAG</div>
@@ -528,20 +515,17 @@
       <a class="nav-link" href="#contact" data-lang-zh="联系我们" data-lang-en="Contact">联系我们</a>
     </nav>
 
-    <!-- 语言切换按钮 -->
     <div class="lang">
       <button id="btn-zh" class="active" aria-pressed="true">中文</button>
       <button id="btn-en" aria-pressed="false">English</button>
     </div>
   </header>
 
-  <!-- ========== 页面切换按钮 ========== -->
   <div class="page-switcher">
     <button class="page-btn active" data-page="lab-page" data-lang-zh="空天地一体化实验室" data-lang-en="Space-Air-Ground Lab">空天地一体化实验室</button>
     <button class="page-btn" data-page="compute-page" data-lang-zh="新疆国际融合算力中心" data-lang-en="Xinjiang Computing Center">新疆国际融合算力中心</button>
   </div>
 
-  <!-- ========== 实验室页面内容 ========== -->
   <div id="lab-page" class="page-content active">
     <!-- Hero 区 -->
     <section class="hero" role="banner" aria-label="Hero">
@@ -649,7 +633,7 @@
         </div>
       </section>
 
-      <!-- ========== 技术与产品服务 ========== -->
+ 
       <section id="services" class="section">
         <h3 data-lang-zh="技术与产品服务" data-lang-en="Technical & Product Services">技术与产品服务</h3>
         
@@ -757,7 +741,6 @@
     </main>
   </div>
 
-  <!-- ========== 算力中心页面内容 ========== -->
   <div id="compute-page" class="page-content">
     <!-- Hero 区 -->
     <section class="hero">
@@ -829,19 +812,16 @@
     © 2025 空天地一体化实验室 / Integrated Laboratory for Space, Air, and Ground Systems
   </footer>
 
-  <!-- ========= 脚本：页面切换和语言切换 ========= -->
   <script>
-    // 页面切换功能
+
     function switchPage(pageId) {
-      // 隐藏所有页面
+
       document.querySelectorAll('.page-content').forEach(page => {
         page.classList.remove('active');
       });
       
-      // 显示目标页面
       document.getElementById(pageId).classList.add('active');
       
-      // 更新按钮状态
       document.querySelectorAll('.page-btn').forEach(btn => {
         btn.classList.remove('active');
         if (btn.getAttribute('data-page') === pageId) {
@@ -849,28 +829,23 @@
         }
       });
       
-      // 滚动到顶部
       window.scrollTo({top: 0, behavior: 'smooth'});
     }
 
-    // 页面切换按钮事件
     document.querySelectorAll('.page-btn').forEach(btn => {
       btn.addEventListener('click', function() {
         switchPage(this.getAttribute('data-page'));
       });
     });
 
-    // 语言切换功能
     (function(){
       const btnZh = document.getElementById('btn-zh');
       const btnEn = document.getElementById('btn-en');
       let currentLang = 'zh';
 
-      // 切换语言函数
       function switchLanguage(lang) {
         currentLang = lang;
         
-        // 切换所有带有 data-lang-zh 和 data-lang-en 属性的元素
         document.querySelectorAll('[data-lang-zh]').forEach(el => {
           const zhText = el.getAttribute('data-lang-zh');
           const enText = el.getAttribute('data-lang-en');
@@ -882,7 +857,6 @@
           }
         });
         
-        // 更新页面切换按钮文本
         document.querySelectorAll('.page-btn').forEach(btn => {
           const zhText = btn.getAttribute('data-lang-zh');
           const enText = btn.getAttribute('data-lang-en');
@@ -894,7 +868,6 @@
           }
         });
         
-        // 更新品牌名称
         const brandName = document.getElementById('brand-name');
         const brandSubtitle = document.getElementById('brand-subtitle');
         
@@ -907,7 +880,6 @@
           brandSubtitle.style.display = 'none';
         }
         
-        // 更新按钮状态
         if (lang === 'zh') {
           btnZh.classList.add('active');
           btnZh.setAttribute('aria-pressed', 'true');
@@ -922,11 +894,9 @@
           document.documentElement.lang = 'en';
         }
       }
-
-      // 初始化为中文
+ 
       switchLanguage('zh');
-
-      // 绑定点击事件
+    
       btnZh.addEventListener('click', () => switchLanguage('zh'));
       btnEn.addEventListener('click', () => switchLanguage('en'));
 
